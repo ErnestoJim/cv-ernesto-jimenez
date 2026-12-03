@@ -1,6 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   const langBtn = document.getElementById("lang-btn");
   const exportBtn = document.getElementById("export-pdf-btn");
+  const snowLayer = document.querySelector(".snow-layer");
   const translations = {
     toolbar_label: "Resume options",
     resume_label: "Ernesto Jimenez's resume",
@@ -54,6 +55,18 @@ document.addEventListener("DOMContentLoaded", () => {
   const spanishText = new Map(textNodes.map((node) => [node, node.innerHTML]));
   const spanishAria = new Map(ariaNodes.map((node) => [node, node.getAttribute("aria-label")]));
   let language = "es";
+
+  for (let i = 0; i < 48; i += 1) {
+    const flake = document.createElement("span");
+    flake.className = "snowflake";
+    flake.style.setProperty("--snow-x", `${Math.random() * 100}%`);
+    flake.style.setProperty("--snow-size", `${2 + Math.random() * 3}px`);
+    flake.style.setProperty("--snow-opacity", `${0.35 + Math.random() * 0.45}`);
+    flake.style.setProperty("--snow-duration", `${8 + Math.random() * 12}s`);
+    flake.style.setProperty("--snow-delay", `${-Math.random() * 20}s`);
+    flake.style.setProperty("--snow-drift", `${-40 + Math.random() * 80}px`);
+    snowLayer.append(flake);
+  }
 
   function applyLanguage(next) {
     const english = next === "en";

@@ -255,6 +255,38 @@ a:hover {
   margin:7px 0 0
 }
 
+.snow-layer {
+  position:fixed;
+  z-index:10;
+  inset:0;
+  overflow:hidden;
+  pointer-events:none
+}
+
+.snowflake {
+  position:absolute;
+  top:-10px;
+  left:var(--snow-x);
+  width:var(--snow-size);
+  height:var(--snow-size);
+  border-radius:50%;
+  background:#fff;
+  opacity:var(--snow-opacity);
+  animation:snowfall var(--snow-duration) linear var(--snow-delay) infinite
+}
+
+@keyframes snowfall {
+  to {
+    transform:translate3d(var(--snow-drift),calc(100vh + 20px),0)
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .snow-layer {
+    display:none
+  }
+}
+
 @media(max-width:700px) {
   body {
     font-size:13.5px
@@ -311,6 +343,9 @@ a:hover {
 }
 
 @media print {
+  .snow-layer {
+    display:none!important
+  }
   html,body {
     background:#fff!important;
     color:#222!important
