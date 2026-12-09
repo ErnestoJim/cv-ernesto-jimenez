@@ -193,6 +193,10 @@ a:hover {
   white-space:nowrap
 }
 
+.role-dates {
+  white-space:normal
+}
+
 .achievement-list {
   margin:7px 0 0;
   padding-left:18px
@@ -253,6 +257,10 @@ a:hover {
 
 .languages {
   margin:7px 0 0
+}
+
+.certifications {
+  margin:4px 0 0
 }
 
 .snow-layer {
@@ -423,6 +431,9 @@ a:hover {
   }
   .languages {
     margin-top:4px
+  }
+  .certifications {
+    margin-top:3px
   }
   a {
     color:#205f9a!important
