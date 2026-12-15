@@ -1,103 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="CV de Ernesto Jimenez: arquitecto de soluciones AWS y .NET, líder técnico y asesor tecnológico.">
-  <title>Ernesto Jimenez | CV</title>
+  <meta name="theme-color" content="#101d2d">
+  <meta name="description" content="Ernesto Jimenez: arquitecto de software y Tech Lead especializado en .NET, AWS y modernización empresarial.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ernesto Jimenez | Arquitectura de software y liderazgo técnico">
+  <meta property="og:description" content="Arquitectura de software, modernización cloud y liderazgo técnico. Madrid, España.">
+  <meta property="og:url" content="https://ernestojim.github.io/cv-ernesto-jimenez/">
+  <meta name="twitter:card" content="summary">
+  <title>Ernesto Jimenez | Arquitectura de software y liderazgo técnico</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="snow-layer" aria-hidden="true"></div>
-  <div class="page-shell">
-    <div class="toolbar" aria-label="Opciones del currículum" data-i18n-aria="toolbar_label">
-      <button id="lang-btn" class="toolbar-btn language-btn" type="button" aria-label="Switch to English">EN</button>
-      <button id="export-pdf-btn" class="toolbar-btn export-btn" type="button" data-i18n="export_pdf">Exportar PDF</button>
-    </div>
-    <main class="resume" aria-label="Currículum de Ernesto Jimenez" data-i18n-aria="resume_label">
-      <header class="resume-header">
-        <h1>Ernesto Jimenez</h1>
-        <p class="headline" data-i18n="headline">Arquitecto de Soluciones (AWS &amp; .NET) · Tech Lead · Asesor Tecnológico Transversal · AI Champion</p>
-        <ul class="contact-list">
-          <li data-i18n="location">Madrid, España</li>
-          <li><a href="mailto:ernestojimenezg@gmail.com">ernestojimenezg@gmail.com</a></li>
-          <li><a href="https://www.linkedin.com/in/ernesto-jimenez-30130240" target="_blank" rel="noreferrer">linkedin.com/in/ernesto-jimenez-30130240</a></li>
-          <li><a href="https://github.com/ErnestoJim" target="_blank" rel="noopener noreferrer">github.com/ErnestoJim</a></li>
-        </ul>
-      </header>
-      <section class="resume-section" aria-labelledby="summary-title">
-        <h2 id="summary-title" data-i18n="summary_title">Perfil profesional</h2>
-        <p class="summary" data-i18n="summary">Ingeniero de software y líder técnico con más de 15 años de experiencia, los últimos cuatro como referente de arquitectura para la Royal Society of Chemistry, editorial científica global (57 revistas, suscriptores en más de 9.000 instituciones): diseñé la arquitectura destino en AWS y lideré la migración de más de 50 aplicaciones internas desde infraestructura on-premise, negocié decisiones de arquitectura directamente con el cliente y hoy actúo como asesor tecnológico transversal y AI Champion interno. Sólida base en .NET/C#, AWS, Terraform y CI/CD, con un enfoque pragmático y orientado al rendimiento en la selección de tecnología. Experiencia previa dirigiendo un departamento de desarrollo interno en hidrocarburos (sistemas de campo, BI e integración con ERP) y en software embebido para control de aerogeneradores.</p>
-      </section>
-      <section class="resume-section" aria-labelledby="experience-title">
-        <h2 id="experience-title" data-i18n="experience_title">Experiencia profesional</h2>
-        <article class="experience">
-          <div class="experience-heading"><div><h3 data-i18n="softtek_company">Softtek — Cliente: Royal Society of Chemistry (RSC)</h3><p class="role" data-i18n="softtek_role">Desarrollador Senior → Tech Lead y Referente de Arquitectura Cloud → Asesor Tecnológico Transversal</p></div><p class="date" data-i18n="softtek_date">May 2022 – Actualidad</p></div>
-          <ul class="achievement-list">
-            <li data-i18n="softtek_1">Diseñé la arquitectura destino en AWS y lideré técnicamente la migración de más de 50 aplicaciones internas desde servidores on-premise a AWS, retirando stacks obsoletos. Ahorro estimado del 20–30% anual en costes de infraestructura, con ahorros adicionales por la actualización continua hacia tecnologías más económicas. Me convertí en la referencia sobre cómo deben estructurarse las aplicaciones en AWS.</li>
-            <li data-i18n="softtek_2">Desarrollé los servicios de integración que conectan las aplicaciones migradas y nuevas aplicaciones que sustituyen sistemas con tecnología obsoleta.</li>
-            <li data-i18n="softtek_3">Lideré varios equipos de desarrollo de 5–6 personas y participé en las negociaciones con el cliente para acordar decisiones de arquitectura, compromisos técnicos y hoja de ruta.</li>
-            <li data-i18n="softtek_4">Reduje los cold starts de AWS Lambda de 5+ segundos (hasta ~10 s en el peor caso) a menos de 1 segundo reconstruyendo APIs .NET seleccionadas en JavaScript y Python, y optimizando dentro de .NET donde el cliente exigía mantener el stack.</li>
-            <li data-i18n="softtek_5">Diseñé módulos reutilizables de Terraform para estandarizar el aprovisionamiento en AWS entre proyectos; toda la infraestructura como código, desplegada con pipelines YAML de GitHub Actions.</li>
-            <li data-i18n="softtek_6">Rol actual: asesor tecnológico transversal del cliente, desbloqueando problemas técnicos complejos y diseñando nuevas aplicaciones.</li>
-            <li data-i18n="softtek_7">AI Champion interno de un equipo de 27 personas del cliente: diseño e imparto una serie de sesiones de una hora con demostraciones en vivo sobre desarrollo asistido por IA (GitHub Copilot, Claude, Codex).</li>
-          </ul>
-        </article>
-        <article class="experience">
-          <div class="experience-heading"><div><h3>Akka Technologies</h3><p class="role" data-i18n="akka_role">Desarrollador Senior (Consultor)</p></div><p class="date" data-i18n="akka_date">Jul 2021 – Abr 2022</p></div>
-          <ul class="achievement-list">
-            <li data-i18n="akka_1">Mantenimiento y evolución de sistemas operativos embebidos (C, shell script) para los equipos de control de aerogeneradores Siemens Gamesa.</li>
-            <li data-i18n="akka_2">Preparación del software y scripts desplegados en estos equipos para mantenimiento, recolección de datos y actualización de software, diseñados para funcionar en emplazamientos remotos sin conexión a internet, en equipos Linux y Windows.</li>
-            <li data-i18n="akka_3">Diagnóstico y resolución de incidencias críticas en producción en sistemas de control de turbinas eólicas, incluidas intervenciones en sitio.</li>
-          </ul>
-        </article>
-        <article class="experience">
-          <div class="experience-heading"><div><h3>INECO</h3><p class="role" data-i18n="ineco_role">Analista / Desarrollador de Software</p></div><p class="date" data-i18n="ineco_date">Ene 2021 – Jul 2021</p></div>
-          <ul class="achievement-list"><li data-i18n="ineco_1">Migración del sistema de compras y control de AENA desde un código legacy obsoleto a tecnologías .NET modernas, y desarrollo de nuevas funcionalidades con .NET y Angular.</li></ul>
-        </article>
-        <article class="experience">
-          <div class="experience-heading"><div><h3>Environmental Solutions de Venezuela (ESVENCA)</h3><p class="role" data-i18n="esvenca_roles">Coordinador del Departamento de Desarrollo (Sistemas de Información) · Analista Programador Senior</p><p class="date role-dates" data-i18n="esvenca_dates">Ago 2014 – Abr 2016 · Oct 2012 – Jul 2014</p></div></div>
-          <ul class="achievement-list">
-            <li data-i18n="esvenca_1">Ingresé como Analista Programador Senior y fui promovido a coordinador del departamento de desarrollo interno, liderando hasta 15 personas (desarrolladores y planificadores de proyecto) en software de producción y administración, además de integraciones con SAP y otras plataformas.</li>
-            <li data-i18n="esvenca_2">Bitácora de Operaciones: app portátil offline-first usada por ingenieros en pozos y sitios remotos para registrar datos de producción y mantenimiento; sincronizaba continuamente con un repositorio central cuando había conexión, manteniendo los resultados actualizados.</li>
-            <li data-i18n="esvenca_3">Plataforma de evaluaciones de desempeño: pruebas a medida por nivel y tipo de ingeniería y por áreas administrativas (RR. HH., contabilidad), más de 800 pruebas anuales, con informes de desempeño que alimentaban decisiones de promoción.</li>
-            <li data-i18n="esvenca_4">Plataforma de Business Intelligence que consolidaba datos de toda la empresa en estudios, informes y dashboards para ofrecer a la dirección una imagen actual del negocio.</li>
-            <li data-i18n="esvenca_5">Trabajo directo con la alta dirección, convirtiendo necesidades e ideas de negocio en herramientas medibles y de fácil acceso para la toma de decisiones.</li>
-          </ul>
-        </article>
-        <div class="earlier-experience">
-          <h3 data-i18n="earlier_title">Experiencia anterior</h3>
-          <ul class="earlier-list">
-            <li><span data-i18n="earlier_apara"><strong>APARA</strong> · Ingeniero de Software</span><time data-i18n="earlier_apara_date">Feb 2020 – Nov 2020</time></li>
-            <li><span data-i18n="earlier_minsait"><strong>Minsait (Indra)</strong> · Ingeniero Senior; mentoría de desarrolladores junior</span><time data-i18n="earlier_minsait_date">Mar 2019 – Feb 2020</time></li>
-            <li><span data-i18n="earlier_teamnet"><strong>TEAMNET S.L.</strong> · Desarrollador Full-stack</span><time data-i18n="earlier_teamnet_date">Jun 2018 – Feb 2019</time></li>
-            <li><span data-i18n="earlier_soaint"><strong>SOAINT</strong> · Consultor Técnico; mentoría de desarrolladores nuevos</span><time data-i18n="earlier_soaint_date">Abr 2016 – Nov 2017</time></li>
-            <li><span data-i18n="earlier_adamantio"><strong>Adamantio, C.A.</strong> · Analista, Desarrollador y Consultor</span><time data-i18n="earlier_adamantio_date">Abr 2011 – Sep 2012</time></li>
-            <li><span data-i18n="earlier_styc"><strong>Styc, C.A.</strong> · Programador</span><time data-i18n="earlier_styc_date">Jun 2009 – Jun 2010</time></li>
-          </ul>
+  <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Ernesto Jimenez, inicio">EJ<span class="brand-dot">.</span></a>
+      <nav class="site-nav" aria-label="Navegación principal" data-i18n-aria="nav_label">
+        <a href="#proyectos" data-i18n="nav_work">Trabajo</a>
+        <a href="#trayectoria" data-i18n="nav_experience">Trayectoria</a>
+        <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <button id="lang-btn" class="lang-btn" type="button" aria-label="Switch to English">EN</button>
+        <button id="print-btn" class="print-btn" type="button" data-i18n="print">Imprimir / PDF</button>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section id="inicio" class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="eyebrow">ARQUITECTURA DE SOFTWARE · LIDERAZGO TÉCNICO</p>
+          <h1 id="hero-title" data-i18n="hero_title">Arquitectura que funciona. Equipos que avanzan<span class="accent">.</span></h1>
+          <p class="hero-lead" data-i18n="hero_lead">Soy Ernesto Jimenez. Diseño y modernizo sistemas empresariales, lidero equipos de ingeniería y convierto decisiones técnicas complejas en soluciones que se pueden construir y operar.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#proyectos" data-i18n="see_work">Ver mi trabajo <span aria-hidden="true">↗</span></a>
+            <a class="button button-text" href="mailto:ernestojimenezg@gmail.com" data-i18n="contact_me">Contactar <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero-location" data-i18n="location">Madrid, España · Más de 15 años de experiencia</p>
+          <p class="print-contact">ernestojimenezg@gmail.com · linkedin.com/in/ernesto-jimenez-30130240 · github.com/ErnestoJim</p>
+        </div>
+        <div class="hero-panel" aria-label="Áreas de especialidad" data-i18n-aria="specialties_label">
+          <div class="panel-top"><span data-i18n="panel_label">EN QUÉ TRABAJO</span><span class="panel-symbol" aria-hidden="true">↗</span></div>
+          <ol class="focus-list">
+            <li><span>01</span><strong data-i18n="focus_arch">Arquitectura y modernización cloud</strong></li>
+            <li><span>02</span><strong data-i18n="focus_engineering">Ingeniería .NET y sistemas distribuidos</strong></li>
+            <li><span>03</span><strong data-i18n="focus_leadership">Liderazgo técnico y adopción de IA</strong></li>
+          </ol>
+          <div class="panel-bottom"><span>AWS</span><span>.NET</span><span>Terraform</span><span>CI/CD</span></div>
         </div>
       </section>
-      <section class="resume-section" aria-labelledby="skills-title">
-        <h2 id="skills-title" data-i18n="skills_title">Competencias clave</h2>
-        <div class="skill-rows">
-          <p data-i18n="skills_leadership"><strong>Arquitectura y liderazgo:</strong> Arquitectura de soluciones · Migraciones on-premise a AWS · Arquitectura AWS multi-cuenta segura · Selección tecnológica basada en rendimiento · Negociación con cliente · Liderazgo de equipos (5–15 personas) y mentoría</p>
-          <p data-i18n="skills_cloud"><strong>Cloud y DevOps:</strong> AWS (Lambda, ECS, EC2, RDS, DynamoDB, S3, SQS, SNS, API Gateway, CloudWatch, VPC, IAM, multi-cuenta) · Terraform (módulos reutilizables) · CI/CD con GitHub Actions · Git/GitHub · Bash · Linux y Windows</p>
-          <p data-i18n="skills_backend"><strong>Desarrollo:</strong> .NET/C# (10+ años; sistemas empresariales, orientados a eventos y distribuidos) · JavaScript · Python · C/C++ · Java · SQL</p>
-          <p data-i18n="skills_ai"><strong>Ingeniería asistida por IA:</strong> GitHub Copilot, Claude, Codex, Ollama (LLMs locales) · sesiones internas de formación</p>
+
+      <section class="impact-band" aria-label="Aspectos destacados" data-i18n-aria="impact_label">
+        <div><strong>15+</strong><span data-i18n="impact_years">años en ingeniería de software</span></div>
+        <div><strong data-i18n="impact_cloud_word">Cloud</strong><span data-i18n="impact_apps">modernización de plataformas empresariales</span></div>
+        <div><strong data-i18n="impact_lead_word">Liderazgo</strong><span data-i18n="impact_lambda">equipos, decisiones técnicas y formación</span></div>
+      </section>
+
+      <section id="proyectos" class="content-section" aria-labelledby="work-title">
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="work_kicker">TRABAJO DESTACADO</p><h2 id="work-title" data-i18n="work_title">Problemas reales. Decisiones concretas.</h2></div><p data-i18n="work_intro">Una selección de iniciativas en las que he aportado diseño, implementación o dirección técnica.</p></div>
+        <div class="case-grid">
+          <article class="case-card case-featured">
+            <div class="case-top"><span class="case-number">01 / AWS</span><span class="case-icon" aria-hidden="true">↗</span></div>
+            <h3 data-i18n="case_cloud_title">Modernización cloud empresarial</h3>
+            <p data-i18n="case_cloud_body">Participé en el diseño de la arquitectura destino y lideré trabajo técnico en un programa de modernización cloud de gran escala. El trabajo incluyó migración de aplicaciones, integración entre sistemas y evolución de tecnología existente.</p>
+            <p class="case-foot" data-i18n="case_cloud_foot">Arquitectura AWS · Migración · Integración</p>
+          </article>
+          <article class="case-card">
+            <div class="case-top"><span class="case-number">02 / SERVERLESS</span><span class="case-icon" aria-hidden="true">↗</span></div>
+            <h3 data-i18n="case_lambda_title">APIs con menor latencia de arranque</h3>
+            <p data-i18n="case_lambda_body">Evalué runtimes y optimicé APIs serverless para reducir significativamente el tiempo de arranque. Según las restricciones de cada servicio, trabajé con JavaScript, Python o .NET.</p>
+            <p class="case-foot" data-i18n="case_lambda_foot">AWS Lambda · .NET · JavaScript · Python</p>
+          </article>
+          <article class="case-card">
+            <div class="case-top"><span class="case-number" data-i18n="case_platform_label">03 / PLATAFORMA</span><span class="case-icon" aria-hidden="true">↗</span></div>
+            <h3 data-i18n="case_iac_title">Infraestructura reutilizable</h3>
+            <p data-i18n="case_iac_body">Diseñé módulos de Terraform y pipelines de GitHub Actions para estandarizar el aprovisionamiento y los despliegues en AWS entre proyectos y entornos.</p>
+            <p class="case-foot" data-i18n="case_iac_foot">Terraform · GitHub Actions · CI/CD</p>
+          </article>
         </div>
+        <p class="confidentiality" data-i18n="confidentiality">Los casos se presentan de forma general para respetar la confidencialidad de los proyectos y clientes.</p>
       </section>
-      <section class="resume-section education-section" aria-labelledby="education-title">
-        <h2 id="education-title" data-i18n="education_title">Formación e idiomas</h2>
-        <div class="education-row"><p data-i18n="education_master"><strong>Universidad Europea</strong> · Máster en Big Data (Informática)</p><time>2016 – 2017</time></div>
-        <div class="education-row"><p data-i18n="education_degree"><strong>Universidad de Oriente, Venezuela</strong> · Ingeniería en Sistemas</p><time>2003 – 2009</time></div>
-        <p class="languages" data-i18n="languages"><strong>Idiomas:</strong> Español nativo · Inglés nivel profesional</p>
-        <p class="certifications" data-i18n="certifications"><strong>Certificaciones:</strong> Certificación en IA, Big School (en curso)</p>
+
+      <section id="trayectoria" class="content-section experience-section" aria-labelledby="experience-title">
+        <div class="section-heading"><div><p class="eyebrow" data-i18n="experience_kicker">TRAYECTORIA</p><h2 id="experience-title" data-i18n="experience_title">De la implementación al criterio arquitectónico.</h2></div><p data-i18n="experience_intro">He trabajado en publicación científica, energía eólica, hidrocarburos e infraestructura aeroportuaria.</p></div>
+        <div class="timeline">
+          <article class="job"><div class="job-meta"><span class="job-date" data-i18n="softtek_date">2022 — Actualidad</span><h3>Softtek <span data-i18n="softtek_sector"> / sector editorial científico</span></h3><p data-i18n="softtek_role">Desarrollador senior → Tech Lead → Asesor tecnológico transversal</p></div><div class="job-detail"><p data-i18n="softtek_body">Arquitectura AWS, integración empresarial y liderazgo de equipos de desarrollo. Colaboro con responsables del cliente en decisiones técnicas y prioridades. También imparto sesiones prácticas de desarrollo asistido por IA.</p><ul class="print-details"><li data-i18n="softtek_print_1">Diseño de arquitecturas destino en AWS para modernizar aplicaciones e integraciones empresariales.</li><li data-i18n="softtek_print_2">Módulos reutilizables de Terraform y pipelines CI/CD con GitHub Actions entre proyectos.</li><li data-i18n="softtek_print_3">Evaluación de runtimes y optimización de APIs serverless para reducir la latencia de arranque.</li></ul></div></article>
+          <article class="job"><div class="job-meta"><span class="job-date" data-i18n="akka_date">2021 — 2022</span><h3>Akka Technologies <span data-i18n="akka_sector"> / sector eólico</span></h3><p data-i18n="akka_role">Desarrollador senior</p></div><div class="job-detail"><p data-i18n="akka_body">Software embebido en C y shell para el control y mantenimiento de aerogeneradores, incluidas herramientas que operaban sin conexión e incidencias críticas en producción.</p><ul class="print-details"><li data-i18n="akka_print">Herramientas de mantenimiento, captura de datos y actualización para equipos en ubicaciones remotas.</li></ul></div></article>
+          <article class="job"><div class="job-meta"><span class="job-date" data-i18n="ineco_date">2021</span><h3>INECO <span data-i18n="ineco_sector"> / sector aeroportuario</span></h3><p data-i18n="ineco_role">Analista y desarrollador</p></div><div class="job-detail"><p data-i18n="ineco_body">Modernización de un sistema de compras y control y desarrollo de nuevas funciones con .NET y Angular.</p></div></article>
+          <article class="job"><div class="job-meta"><span class="job-date" data-i18n="esvenca_date">2012 — 2016</span><h3>ESVENCA</h3><p data-i18n="esvenca_role">Analista programador senior → Coordinador de desarrollo</p></div><div class="job-detail"><p data-i18n="esvenca_body">Lideré un departamento de desarrollo interno. Construimos sistemas de campo con sincronización offline, herramientas de evaluación y soluciones de BI para la dirección.</p><ul class="print-details"><li data-i18n="esvenca_print">Integración de sistemas empresariales y coordinación directa con responsables de negocio.</li></ul></div></article>
+        </div>
+        <details class="earlier"><summary data-i18n="earlier_summary">Ver experiencia anterior <span aria-hidden="true">+</span></summary><p data-i18n="earlier_body">APARA (2020) · Minsait (2019–2020) · TEAMNET (2018–2019) · SOAINT (2016–2017) · Adamantio (2011–2012) · Styc (2009–2010)</p></details><p class="print-earlier" data-i18n="earlier_body">APARA (2020) · Minsait (2019–2020) · TEAMNET (2018–2019) · SOAINT (2016–2017) · Adamantio (2011–2012) · Styc (2009–2010)</p>
       </section>
+
+      <section class="content-section about-section" aria-labelledby="about-title">
+        <div><p class="eyebrow" data-i18n="about_kicker">MI FORMA DE TRABAJAR</p><h2 id="about-title" data-i18n="about_title">Diseño con visión de largo plazo. Construyo con los pies en la tierra.</h2></div>
+        <div class="about-copy"><p data-i18n="about_body">Combino ingeniería hands-on, modernización de plataformas y liderazgo técnico. Me interesa entender las restricciones del negocio, elegir la tecnología adecuada y acompañar a los equipos hasta que la solución funciona en la práctica.</p><div class="skill-tags" aria-label="Especialidades" data-i18n-aria="skills_label"><span>.NET / C#</span><span>AWS</span><span>Terraform</span><span data-i18n="skill_arch">Arquitectura de software</span><span>CI/CD</span><span data-i18n="skill_distributed">Sistemas distribuidos</span></div><p class="education" data-i18n="education">Ingeniería de Sistemas, Universidad de Oriente · Máster en Big Data, Universidad Europea<br>Español nativo · Inglés profesional</p></div>
+      </section>
+
+      <section id="contacto" class="contact-section" aria-labelledby="contact-title"><p class="eyebrow" data-i18n="contact_kicker">HABLEMOS</p><h2 id="contact-title" data-i18n="contact_title">¿Tienes un reto de arquitectura o ingeniería?</h2><p data-i18n="contact_body">Me interesa colaborar en modernización de software, arquitectura cloud y liderazgo técnico.</p><a class="button button-light" href="mailto:ernestojimenezg@gmail.com">ernestojimenezg@gmail.com <span aria-hidden="true">↗</span></a></section>
     </main>
+    <footer class="site-footer"><span>© <span id="year">2026</span> Ernesto Jimenez</span><div><a href="https://www.linkedin.com/in/ernesto-jimenez-30130240" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/ErnestoJim" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#inicio" data-i18n="back_top">Volver arriba ↑</a></div></footer>
   </div>
-  <script src="script.js"></script>
 </body>
 </html>
