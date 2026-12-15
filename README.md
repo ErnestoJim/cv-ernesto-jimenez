@@ -1,10 +1,10 @@
 # Ernesto Jimenez — CV y web personal
 
-Sitio estático sobre arquitectura de software y liderazgo técnico, publicado en [GitHub Pages](https://ernestojim.github.io/cv-ernesto-jimenez/). Presenta una selección de trabajos, trayectoria, especialidades y formas de contacto. Los casos se describen de manera general para respetar la confidencialidad de proyectos y clientes.
+Sitio estático sobre arquitectura de software y liderazgo técnico. La rama `main` está [publicada en GitHub Pages](https://ernestojim.github.io/cv-ernesto-jimenez/); esta rama contiene una propuesta visual de **cuaderno de arquitectura** para revisar antes de publicarla. Los casos se describen de manera general para respetar la confidencialidad de proyectos y clientes.
 
 ## Características
 
-- Diseño tipográfico adaptable a escritorio y móvil.
+- Portada de cuaderno, índice lateral, fichas de decisiones y diagramas abstractos, adaptados a escritorio y móvil.
 - Contenido en español e inglés, con cambio de idioma sin recargar la página.
 - Botón **Imprimir / PDF** que abre el diálogo de impresión del navegador. La hoja de estilos incluye una versión A4 con información adicional de trayectoria y contacto.
 - Navegación por secciones, enlaces de contacto y metadatos para compartir la página.
@@ -19,7 +19,7 @@ Sitio estático sobre arquitectura de software y liderazgo técnico, publicado e
 | `favicon.svg` | Icono del sitio. |
 | `assets/logos/` | Recursos heredados; la página actual no los utiliza. |
 
-No hay dependencias de compilación. Se cargan las fuentes DM Sans y Manrope desde Google Fonts, con alternativas del sistema.
+No hay dependencias de compilación. Se cargan Newsreader, IBM Plex Sans e IBM Plex Mono desde Google Fonts, con alternativas del sistema.
 
 ## Vista local
 

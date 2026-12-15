@@ -3,111 +3,119 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101d2d">
-  <meta name="description" content="Ernesto Jimenez: arquitecto de software y Tech Lead especializado en .NET, AWS y modernización empresarial.">
+  <meta name="theme-color" content="#ede9de">
+  <meta name="description" content="Ernesto Jimenez: arquitectura de software, liderazgo técnico y modernización de sistemas.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ernesto Jimenez | Arquitectura de software y liderazgo técnico">
-  <meta property="og:description" content="Arquitectura de software, modernización cloud y liderazgo técnico. Madrid, España.">
+  <meta property="og:description" content="Un cuaderno de trabajo sobre arquitectura, ingeniería y equipos.">
   <meta property="og:url" content="https://ernestojim.github.io/cv-ernesto-jimenez/">
   <meta name="twitter:card" content="summary">
   <title>Ernesto Jimenez | Arquitectura de software y liderazgo técnico</title>
-  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script src="script.js?v=2" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="script.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
-  <div class="site-shell">
-    <header class="site-header">
-      <a class="brand" href="#inicio" aria-label="Ernesto Jimenez, inicio">EJ<span class="brand-dot">.</span></a>
-      <nav class="site-nav" aria-label="Navegación principal" data-i18n-aria="nav_label">
-        <a href="#proyectos" data-i18n="nav_work">Trabajo</a>
-        <a href="#trayectoria" data-i18n="nav_experience">Trayectoria</a>
-        <a href="#contacto" data-i18n="nav_contact">Contacto</a>
-      </nav>
-      <div class="header-actions">
-        <button id="lang-btn" class="lang-btn" type="button" aria-label="Switch to English">EN</button>
-        <button id="print-btn" class="print-btn" type="button" data-i18n="print">Imprimir / PDF</button>
+  <div class="book">
+    <aside class="sidebar" aria-label="Índice del cuaderno" data-i18n-aria="sidebar_label">
+      <div class="sidebar-top">
+        <a class="brand" href="#inicio" aria-label="Ernesto Jimenez, inicio">EJ<span aria-hidden="true">/</span></a>
+        <p class="sidebar-title" data-i18n="sidebar_title">Cuaderno de<br>arquitectura</p>
+        <p class="sidebar-subtitle" data-i18n="sidebar_subtitle">Ernesto Jimenez<br>Madrid, España</p>
       </div>
-    </header>
+      <nav class="site-nav" aria-label="Navegación principal" data-i18n-aria="nav_label">
+        <span class="nav-caption" data-i18n="index_label">ÍNDICE</span>
+        <a href="#inicio"><span>00</span><span data-i18n="nav_intro">Portada</span></a>
+        <a href="#proyectos"><span>01</span><span data-i18n="nav_work">Decisiones</span></a>
+        <a href="#trayectoria"><span>02</span><span data-i18n="nav_experience">Trayectoria</span></a>
+        <a href="#metodo"><span>03</span><span data-i18n="nav_method">Método</span></a>
+        <a href="#contacto"><span>04</span><span data-i18n="nav_contact">Contacto</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <p class="sidebar-note" data-i18n="sidebar_note">Arquitectura que se puede construir, operar y mejorar.</p>
+        <div class="header-actions">
+          <button id="lang-btn" class="lang-btn" type="button" aria-label="Switch to English">EN</button>
+          <button id="print-btn" class="print-btn" type="button" data-i18n="print">Imprimir / PDF ↗</button>
+        </div>
+      </div>
+    </aside>
 
-    <main id="contenido">
-      <section id="inicio" class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
+    <main id="contenido" class="pages">
+      <section id="inicio" class="cover chapter" aria-labelledby="hero-title">
+        <div class="chapter-line"><span data-i18n="cover_label">CUADERNO / 00</span><span data-i18n="cover_revision">MADRID · EDICIÓN 01</span></div>
+        <div class="cover-body">
           <p class="eyebrow" data-i18n="eyebrow">ARQUITECTURA DE SOFTWARE · LIDERAZGO TÉCNICO</p>
-          <h1 id="hero-title" data-i18n="hero_title">Arquitectura que funciona. Equipos que avanzan<span class="accent">.</span></h1>
+          <h1 id="hero-title" data-i18n="hero_title">Pensar el sistema.<br> <em>Hacerlo funcionar.</em></h1>
           <p class="hero-lead" data-i18n="hero_lead">Soy Ernesto Jimenez. Diseño y modernizo sistemas empresariales, lidero equipos de ingeniería y convierto decisiones técnicas complejas en soluciones que se pueden construir y operar.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#proyectos" data-i18n="see_work">Ver mi trabajo <span aria-hidden="true">↗</span></a>
-            <a class="button button-text" href="mailto:ernestojimenezg@gmail.com" data-i18n="contact_me">Contactar <span aria-hidden="true">→</span></a>
-          </div>
-          <p class="hero-location" data-i18n="location">Madrid, España · Más de 15 años de experiencia</p>
-          <p class="print-contact">ernestojimenezg@gmail.com · linkedin.com/in/ernesto-jimenez-30130240 · github.com/ErnestoJim</p>
+          <div class="cover-links"><a href="#proyectos" data-i18n="see_work">Explorar decisiones <span aria-hidden="true">↗</span></a><a href="mailto:ernestojimenezg@gmail.com" data-i18n="contact_me">Escribirme <span aria-hidden="true">→</span></a></div>
         </div>
-        <div class="hero-panel" aria-label="Áreas de especialidad" data-i18n-aria="specialties_label">
-          <div class="panel-top"><span data-i18n="panel_label">EN QUÉ TRABAJO</span><span class="panel-symbol" aria-hidden="true">↗</span></div>
-          <ol class="focus-list">
-            <li><span>01</span><strong data-i18n="focus_arch">Arquitectura y modernización cloud</strong></li>
-            <li><span>02</span><strong data-i18n="focus_engineering">Ingeniería .NET y sistemas distribuidos</strong></li>
-            <li><span>03</span><strong data-i18n="focus_leadership">Liderazgo técnico y adopción de IA</strong></li>
-          </ol>
-          <div class="panel-bottom"><span>AWS</span><span>.NET</span><span>Terraform</span><span>CI/CD</span></div>
-        </div>
+        <figure class="cover-diagram" aria-label="Esquema abstracto del proceso de trabajo" data-i18n-aria="diagram_label">
+          <figcaption data-i18n="diagram_caption">FIG. 01 — DE LA NECESIDAD AL SISTEMA</figcaption>
+          <div class="diagram-flow" aria-hidden="true"><div class="diagram-node"><span>01</span><strong data-i18n="diagram_need">Necesidad</strong></div><i></i><div class="diagram-node emphasized"><span>02</span><strong data-i18n="diagram_decision">Decisión</strong></div><i></i><div class="diagram-node"><span>03</span><strong data-i18n="diagram_delivery">Sistema</strong></div></div>
+          <p data-i18n="diagram_note">Una buena arquitectura continúa siendo útil después del despliegue.</p>
+        </figure>
+        <div class="cover-footer"><span data-i18n="location">Madrid, España · Más de 15 años de experiencia</span><span>ERNESTOJIM / 001</span></div>
+        <p class="print-contact">ernestojimenezg@gmail.com · linkedin.com/in/ernesto-jimenez-30130240 · github.com/ErnestoJim</p>
       </section>
 
-      <section class="impact-band" aria-label="Aspectos destacados" data-i18n-aria="impact_label">
-        <div><strong>15+</strong><span data-i18n="impact_years">años en ingeniería de software</span></div>
-        <div><strong data-i18n="impact_cloud_word">Cloud</strong><span data-i18n="impact_apps">modernización de plataformas empresariales</span></div>
-        <div><strong data-i18n="impact_lead_word">Liderazgo</strong><span data-i18n="impact_lambda">equipos, decisiones técnicas y formación</span></div>
-      </section>
-
-      <section id="proyectos" class="content-section" aria-labelledby="work-title">
-        <div class="section-heading"><div><p class="eyebrow" data-i18n="work_kicker">TRABAJO DESTACADO</p><h2 id="work-title" data-i18n="work_title">Problemas reales. Decisiones concretas.</h2></div><p data-i18n="work_intro">Una selección de iniciativas en las que he aportado diseño, implementación o dirección técnica.</p></div>
-        <div class="case-grid">
-          <article class="case-card case-featured">
-            <div class="case-top"><span class="case-number">01 / AWS</span><span class="case-icon" aria-hidden="true">↗</span></div>
-            <h3 data-i18n="case_cloud_title">Modernización cloud empresarial</h3>
-            <p data-i18n="case_cloud_body">Participé en el diseño de la arquitectura destino y lideré trabajo técnico en un programa de modernización cloud de gran escala. El trabajo incluyó migración de aplicaciones, integración entre sistemas y evolución de tecnología existente.</p>
-            <p class="case-foot" data-i18n="case_cloud_foot">Arquitectura AWS · Migración · Integración</p>
+      <section id="proyectos" class="chapter work-chapter" aria-labelledby="work-title">
+        <div class="chapter-line"><span data-i18n="work_index">01 / DECISIONES</span><span>002—004</span></div>
+        <div class="chapter-heading"><div><p class="eyebrow" data-i18n="work_kicker">TRABAJO SELECCIONADO</p><h2 id="work-title" data-i18n="work_title">Tres problemas.<br> <em>Tres formas de abordarlos.</em></h2></div><p data-i18n="work_intro">Una selección de iniciativas en las que he aportado diseño, implementación o dirección técnica.</p></div>
+        <div class="case-list">
+          <article class="case-study">
+            <div class="case-rail"><span>01 / AWS</span><div class="rail-mark"></div></div>
+            <div class="case-main"><h3 data-i18n="case_cloud_title">Modernización cloud empresarial</h3><p data-i18n="case_cloud_body">Participé en el diseño de la arquitectura destino y lideré trabajo técnico en un programa de modernización cloud de gran escala. El trabajo incluyó migración de aplicaciones, integración entre sistemas y evolución de tecnología existente.</p><p class="case-foot" data-i18n="case_cloud_foot">Arquitectura AWS · Migración · Integración</p></div>
+            <div class="case-sketch" aria-hidden="true"><span data-i18n="sketch_legacy">existente</span><b>→</b><span data-i18n="sketch_integration">integración</span><b>→</b><span>cloud</span></div>
           </article>
-          <article class="case-card">
-            <div class="case-top"><span class="case-number">02 / SERVERLESS</span><span class="case-icon" aria-hidden="true">↗</span></div>
-            <h3 data-i18n="case_lambda_title">APIs con menor latencia de arranque</h3>
-            <p data-i18n="case_lambda_body">Evalué runtimes y optimicé APIs serverless para reducir significativamente el tiempo de arranque. Según las restricciones de cada servicio, trabajé con JavaScript, Python o .NET.</p>
-            <p class="case-foot" data-i18n="case_lambda_foot">AWS Lambda · .NET · JavaScript · Python</p>
+          <article class="case-study">
+            <div class="case-rail"><span>02 / LAMBDA</span><div class="rail-mark"></div></div>
+            <div class="case-main"><h3 data-i18n="case_lambda_title">APIs con menor latencia de arranque</h3><p data-i18n="case_lambda_body">Evalué runtimes y optimicé APIs serverless para reducir significativamente el tiempo de arranque. Según las restricciones de cada servicio, trabajé con JavaScript, Python o .NET.</p><p class="case-foot" data-i18n="case_lambda_foot">AWS Lambda · .NET · JavaScript · Python</p></div>
+            <div class="case-sketch" aria-hidden="true"><span data-i18n="sketch_observe">observar</span><b>→</b><span data-i18n="sketch_choose">elegir</span><b>→</b><span data-i18n="sketch_optimize">optimizar</span></div>
           </article>
-          <article class="case-card">
-            <div class="case-top"><span class="case-number" data-i18n="case_platform_label">03 / PLATAFORMA</span><span class="case-icon" aria-hidden="true">↗</span></div>
-            <h3 data-i18n="case_iac_title">Infraestructura reutilizable</h3>
-            <p data-i18n="case_iac_body">Diseñé módulos de Terraform y pipelines de GitHub Actions para estandarizar el aprovisionamiento y los despliegues en AWS entre proyectos y entornos.</p>
-            <p class="case-foot" data-i18n="case_iac_foot">Terraform · GitHub Actions · CI/CD</p>
+          <article class="case-study">
+            <div class="case-rail"><span data-i18n="case_platform_label">03 / PLATAFORMA</span><div class="rail-mark"></div></div>
+            <div class="case-main"><h3 data-i18n="case_iac_title">Infraestructura reutilizable</h3><p data-i18n="case_iac_body">Diseñé módulos de Terraform y pipelines de GitHub Actions para estandarizar el aprovisionamiento y los despliegues en AWS entre proyectos y entornos.</p><p class="case-foot" data-i18n="case_iac_foot">Terraform · GitHub Actions · CI/CD</p></div>
+            <div class="case-sketch" aria-hidden="true"><span data-i18n="sketch_pattern">patrón</span><b>→</b><span data-i18n="sketch_module">módulo</span><b>→</b><span data-i18n="sketch_deploy">despliegue</span></div>
           </article>
         </div>
-        <p class="confidentiality" data-i18n="confidentiality">Los casos se presentan de forma general para respetar la confidencialidad de los proyectos y clientes.</p>
+        <p class="confidentiality"><span>NOTA / 01</span> <span data-i18n="confidentiality">Los casos se presentan de forma general para respetar la confidencialidad de los proyectos y clientes.</span></p>
       </section>
 
-      <section id="trayectoria" class="content-section experience-section" aria-labelledby="experience-title">
-        <div class="section-heading"><div><p class="eyebrow" data-i18n="experience_kicker">TRAYECTORIA</p><h2 id="experience-title" data-i18n="experience_title">De la implementación al criterio arquitectónico.</h2></div><p data-i18n="experience_intro">He trabajado en publicación científica, energía eólica, hidrocarburos e infraestructura aeroportuaria.</p></div>
+      <section id="trayectoria" class="chapter experience-chapter" aria-labelledby="experience-title">
+        <div class="chapter-line"><span data-i18n="experience_index">02 / TRAYECTORIA</span><span>005—006</span></div>
+        <div class="chapter-heading"><div><p class="eyebrow" data-i18n="experience_kicker">EXPERIENCIA</p><h2 id="experience-title" data-i18n="experience_title">De la implementación<br> <em>al criterio arquitectónico.</em></h2></div><p data-i18n="experience_intro">He trabajado en publicación científica, energía eólica, hidrocarburos e infraestructura aeroportuaria.</p></div>
         <div class="timeline">
-          <article class="job"><div class="job-meta"><span class="job-date" data-i18n="softtek_date">2022 — Actualidad</span><h3>Softtek <span data-i18n="softtek_sector"> / sector editorial científico</span></h3><p data-i18n="softtek_role">Desarrollador senior → Tech Lead → Asesor tecnológico transversal</p></div><div class="job-detail"><p data-i18n="softtek_body">Arquitectura AWS, integración empresarial y liderazgo de equipos de desarrollo. Colaboro con responsables del cliente en decisiones técnicas y prioridades. También imparto sesiones prácticas de desarrollo asistido por IA.</p><ul class="print-details"><li data-i18n="softtek_print_1">Diseño de arquitecturas destino en AWS para modernizar aplicaciones e integraciones empresariales.</li><li data-i18n="softtek_print_2">Módulos reutilizables de Terraform y pipelines CI/CD con GitHub Actions entre proyectos.</li><li data-i18n="softtek_print_3">Evaluación de runtimes y optimización de APIs serverless para reducir la latencia de arranque.</li></ul></div></article>
-          <article class="job"><div class="job-meta"><span class="job-date" data-i18n="akka_date">2021 — 2022</span><h3>Akka Technologies <span data-i18n="akka_sector"> / sector eólico</span></h3><p data-i18n="akka_role">Desarrollador senior</p></div><div class="job-detail"><p data-i18n="akka_body">Software embebido en C y shell para el control y mantenimiento de aerogeneradores, incluidas herramientas que operaban sin conexión e incidencias críticas en producción.</p><ul class="print-details"><li data-i18n="akka_print">Herramientas de mantenimiento, captura de datos y actualización para equipos en ubicaciones remotas.</li></ul></div></article>
-          <article class="job"><div class="job-meta"><span class="job-date" data-i18n="ineco_date">2021</span><h3>INECO <span data-i18n="ineco_sector"> / sector aeroportuario</span></h3><p data-i18n="ineco_role">Analista y desarrollador</p></div><div class="job-detail"><p data-i18n="ineco_body">Modernización de un sistema de compras y control y desarrollo de nuevas funciones con .NET y Angular.</p></div></article>
+          <article class="job"><div class="job-meta"><span class="job-date" data-i18n="softtek_date">2022 — Actualidad</span><h3>Softtek <small data-i18n="softtek_sector">/ sector editorial científico</small></h3><p data-i18n="softtek_role">Desarrollador senior → Tech Lead → Asesor tecnológico transversal</p></div><div class="job-detail"><p data-i18n="softtek_body">Arquitectura AWS, integración empresarial y liderazgo de equipos de desarrollo. Colaboro con responsables del cliente en decisiones técnicas y prioridades. También imparto sesiones prácticas de desarrollo asistido por IA.</p><ul class="print-details"><li data-i18n="softtek_print_1">Diseño de arquitecturas destino en AWS para modernizar aplicaciones e integraciones empresariales.</li><li data-i18n="softtek_print_2">Módulos reutilizables de Terraform y pipelines CI/CD con GitHub Actions entre proyectos.</li><li data-i18n="softtek_print_3">Evaluación de runtimes y optimización de APIs serverless para reducir la latencia de arranque.</li></ul></div></article>
+          <article class="job"><div class="job-meta"><span class="job-date" data-i18n="akka_date">2021 — 2022</span><h3>Akka Technologies <small data-i18n="akka_sector">/ sector eólico</small></h3><p data-i18n="akka_role">Desarrollador senior</p></div><div class="job-detail"><p data-i18n="akka_body">Software embebido en C y shell para el control y mantenimiento de aerogeneradores, incluidas herramientas que operaban sin conexión e incidencias críticas en producción.</p><ul class="print-details"><li data-i18n="akka_print">Herramientas de mantenimiento, captura de datos y actualización para equipos en ubicaciones remotas.</li></ul></div></article>
+          <article class="job"><div class="job-meta"><span class="job-date" data-i18n="ineco_date">2021</span><h3>INECO <small data-i18n="ineco_sector">/ sector aeroportuario</small></h3><p data-i18n="ineco_role">Analista y desarrollador</p></div><div class="job-detail"><p data-i18n="ineco_body">Modernización de un sistema de compras y control y desarrollo de nuevas funciones con .NET y Angular.</p></div></article>
           <article class="job"><div class="job-meta"><span class="job-date" data-i18n="esvenca_date">2012 — 2016</span><h3>ESVENCA</h3><p data-i18n="esvenca_role">Analista programador senior → Coordinador de desarrollo</p></div><div class="job-detail"><p data-i18n="esvenca_body">Lideré un departamento de desarrollo interno. Construimos sistemas de campo con sincronización offline, herramientas de evaluación y soluciones de BI para la dirección.</p><ul class="print-details"><li data-i18n="esvenca_print">Integración de sistemas empresariales y coordinación directa con responsables de negocio.</li></ul></div></article>
         </div>
-        <details class="earlier"><summary data-i18n="earlier_summary">Ver experiencia anterior <span aria-hidden="true">+</span></summary><p data-i18n="earlier_body">APARA (2020) · Minsait (2019–2020) · TEAMNET (2018–2019) · SOAINT (2016–2017) · Adamantio (2011–2012) · Styc (2009–2010)</p></details><p class="print-earlier" data-i18n="earlier_body">APARA (2020) · Minsait (2019–2020) · TEAMNET (2018–2019) · SOAINT (2016–2017) · Adamantio (2011–2012) · Styc (2009–2010)</p>
+        <details class="earlier"><summary data-i18n="earlier_summary">Ver experiencia anterior <span aria-hidden="true">+</span></summary><p data-i18n="earlier_body">APARA (2020) · Minsait (2019–2020) · TEAMNET (2018–2019) · SOAINT (2016–2017) · Adamantio (2011–2012) · Styc (2009–2010)</p></details>
+        <p class="print-earlier" data-i18n="earlier_body">APARA (2020) · Minsait (2019–2020) · TEAMNET (2018–2019) · SOAINT (2016–2017) · Adamantio (2011–2012) · Styc (2009–2010)</p>
       </section>
 
-      <section class="content-section about-section" aria-labelledby="about-title">
-        <div><p class="eyebrow" data-i18n="about_kicker">MI FORMA DE TRABAJAR</p><h2 id="about-title" data-i18n="about_title">Diseño con visión de largo plazo. Construyo con los pies en la tierra.</h2></div>
-        <div class="about-copy"><p data-i18n="about_body">Combino ingeniería hands-on, modernización de plataformas y liderazgo técnico. Me interesa entender las restricciones del negocio, elegir la tecnología adecuada y acompañar a los equipos hasta que la solución funciona en la práctica.</p><div class="skill-tags" aria-label="Especialidades" data-i18n-aria="skills_label"><span>.NET / C#</span><span>AWS</span><span>Terraform</span><span data-i18n="skill_arch">Arquitectura de software</span><span>CI/CD</span><span data-i18n="skill_distributed">Sistemas distribuidos</span></div><p class="education" data-i18n="education">Ingeniería de Sistemas, Universidad de Oriente · Máster en Big Data, Universidad Europea<br>Español nativo · Inglés profesional</p></div>
+      <section id="metodo" class="chapter method-chapter" aria-labelledby="about-title">
+        <div class="chapter-line"><span data-i18n="method_index">03 / MÉTODO</span><span>007</span></div>
+        <div class="chapter-heading"><div><p class="eyebrow" data-i18n="about_kicker">MI FORMA DE TRABAJAR</p><h2 id="about-title" data-i18n="about_title">Diseño con visión de largo plazo.<br> <em>Construyo con los pies en la tierra.</em></h2></div><p data-i18n="about_body">Combino ingeniería hands-on, modernización de plataformas y liderazgo técnico. Me interesa entender las restricciones del negocio, elegir la tecnología adecuada y acompañar a los equipos hasta que la solución funciona en la práctica.</p></div>
+        <div class="method-grid"><div class="method-note"><span>01</span><strong data-i18n="method_1">Entender antes de elegir tecnología.</strong></div><div class="method-note"><span>02</span><strong data-i18n="method_2">Diseñar para quienes construyen y operan.</strong></div><div class="method-note"><span>03</span><strong data-i18n="method_3">Dejar una base que el equipo pueda evolucionar.</strong></div></div>
+        <div class="toolbox"><p class="margin-label" data-i18n="toolbox_label">HERRAMIENTAS<br> FRECUENTES</p><div class="skill-tags" aria-label="Especialidades" data-i18n-aria="skills_label"><span>.NET / C#</span><span>AWS</span><span>Terraform</span><span data-i18n="skill_arch">Arquitectura de software</span><span>CI/CD</span><span data-i18n="skill_distributed">Sistemas distribuidos</span></div></div>
+        <p class="education" data-i18n="education">Ingeniería de Sistemas, Universidad de Oriente · Máster en Big Data, Universidad Europea<br>Español nativo · Inglés profesional</p>
       </section>
 
-      <section id="contacto" class="contact-section" aria-labelledby="contact-title"><p class="eyebrow" data-i18n="contact_kicker">HABLEMOS</p><h2 id="contact-title" data-i18n="contact_title">¿Tienes un reto de arquitectura o ingeniería?</h2><p data-i18n="contact_body">Me interesa colaborar en modernización de software, arquitectura cloud y liderazgo técnico.</p><a class="button button-light" href="mailto:ernestojimenezg@gmail.com">ernestojimenezg@gmail.com <span aria-hidden="true">↗</span></a></section>
+      <section id="contacto" class="chapter contact-chapter" aria-labelledby="contact-title">
+        <div class="chapter-line"><span data-i18n="contact_index">04 / CONTACTO</span><span>008</span></div>
+        <p class="eyebrow" data-i18n="contact_kicker">SIGUIENTE CONVERSACIÓN</p>
+        <h2 id="contact-title" data-i18n="contact_title">Las mejores decisiones<br> <em>empiezan hablando.</em></h2>
+        <p data-i18n="contact_body">Me interesa colaborar en modernización de software, arquitectura cloud y liderazgo técnico.</p>
+        <a class="contact-link" href="mailto:ernestojimenezg@gmail.com">ernestojimenezg@gmail.com <span aria-hidden="true">↗</span></a>
+        <div class="social-links"><a href="https://www.linkedin.com/in/ernesto-jimenez-30130240" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/ErnestoJim" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+        <footer class="page-footer"><span>© <span id="year">2026</span> Ernesto Jimenez</span><a href="#inicio" data-i18n="back_top">Volver al inicio ↑</a></footer>
+      </section>
     </main>
-    <footer class="site-footer"><span>© <span id="year">2026</span> Ernesto Jimenez</span><div><a href="https://www.linkedin.com/in/ernesto-jimenez-30130240" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/ErnestoJim" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#inicio" data-i18n="back_top">Volver arriba ↑</a></div></footer>
   </div>
 </body>
 </html>
