@@ -1,6 +1,6 @@
 # Ernesto Jimenez — CV y web personal
 
-Sitio estático sobre arquitectura de software y liderazgo técnico. La rama `main` está [publicada en GitHub Pages](https://ernestojim.github.io/cv-ernesto-jimenez/); esta rama contiene una propuesta visual de **cuaderno de arquitectura** para revisar antes de publicarla. Los casos se describen de manera general para respetar la confidencialidad de proyectos y clientes.
+Sitio estático sobre arquitectura de software y liderazgo técnico, [publicado en GitHub Pages](https://ernestojim.github.io/cv-ernesto-jimenez/). Su diseño de **cuaderno de arquitectura** presenta decisiones, trayectoria y método de trabajo. Los casos se describen de manera general para respetar la confidencialidad de proyectos y clientes.
 
 ## Características
 
